@@ -3,9 +3,9 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-06T19:12:58-03:00",
-  "ultima_sincronizacao": "2026-12-06 19:12:58",
-  "data_limite_cotacoes_ativas": "2026-11-06",
+  "gerado_em": "2026-12-07T02:27:46-03:00",
+  "ultima_sincronizacao": "2026-12-07 02:27:46",
+  "data_limite_cotacoes_ativas": "2026-11-07",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
   "fontes": [
@@ -111,22 +111,16 @@
       "unidade_original": "Arroba (@)",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
-      "variacao_valor": 17.67,
-      "variacao_percentual": 13.6977,
+      "variacao_valor": 16.67,
+      "variacao_percentual": 12.8231,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 129.0,
-          "preco": "R$ 129,00/Arroba (@)"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -270,6 +264,12 @@
           "data_iso": "2026-12-06",
           "valor": 146.67,
           "preco": "R$ 146,67/Arroba (@)"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
+          "valor": 146.67,
+          "preco": "R$ 146,67/Arroba (@)"
         }
       ]
     },
@@ -292,22 +292,16 @@
       "unidade_original": "Saca 60 kg",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
       "variacao_valor": -3.5,
       "variacao_percentual": -3.2258,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 108.5,
-          "preco": "R$ 108,50/Saca 60 kg"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -451,6 +445,12 @@
           "data_iso": "2026-12-06",
           "valor": 105.0,
           "preco": "R$ 105,00/Saca 60 kg"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
+          "valor": 105.0,
+          "preco": "R$ 105,00/Saca 60 kg"
         }
       ]
     },
@@ -473,22 +473,16 @@
       "unidade_original": "Saca 60 kg",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
       "variacao_valor": -2.5,
       "variacao_percentual": -0.7752,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 322.5,
-          "preco": "R$ 322,50/Saca 60 kg"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -632,6 +626,12 @@
           "data_iso": "2026-12-06",
           "valor": 320.0,
           "preco": "R$ 320,00/Saca 60 kg"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
+          "valor": 320.0,
+          "preco": "R$ 320,00/Saca 60 kg"
         }
       ]
     },
@@ -654,22 +654,16 @@
       "unidade_original": "Saca 60 kg",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
       "variacao_valor": 0.83,
       "variacao_percentual": 1.4068,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 59.0,
-          "preco": "R$ 59,00/Saca 60 kg"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -813,6 +807,12 @@
           "data_iso": "2026-12-06",
           "valor": 59.83,
           "preco": "R$ 59,83/Saca 60 kg"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
+          "valor": 59.83,
+          "preco": "R$ 59,83/Saca 60 kg"
         }
       ]
     },
@@ -835,22 +835,16 @@
       "unidade_original": "Saca 60 kg",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
       "variacao_valor": 7.25,
       "variacao_percentual": 5.0699,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 143.0,
-          "preco": "R$ 143,00/Saca 60 kg"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -994,6 +988,12 @@
           "data_iso": "2026-12-06",
           "valor": 150.25,
           "preco": "R$ 150,25/Saca 60 kg"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
+          "valor": 150.25,
+          "preco": "R$ 150,25/Saca 60 kg"
         }
       ]
     },
@@ -1016,22 +1016,16 @@
       "unidade_original": "Saca 60 kg",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "06/12/2026",
-      "data_iso": "2026-12-06",
-      "data_inicio_iso": "2026-12-06",
-      "data_fim_iso": "2026-12-06",
-      "periodo_referencia": "06/12/2026",
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "data_inicio_iso": "2026-12-07",
+      "data_fim_iso": "2026-12-07",
+      "periodo_referencia": "07/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
       "variacao_valor": 0.0,
       "variacao_percentual": 0.0,
       "historico_30d": [
-        {
-          "data": "06/11/2026",
-          "data_iso": "2026-11-06",
-          "valor": 50.5,
-          "preco": "R$ 50,50/Saca 60 kg"
-        },
         {
           "data": "07/11/2026",
           "data_iso": "2026-11-07",
@@ -1173,6 +1167,12 @@
         {
           "data": "06/12/2026",
           "data_iso": "2026-12-06",
+          "valor": 50.5,
+          "preco": "R$ 50,50/Saca 60 kg"
+        },
+        {
+          "data": "07/12/2026",
+          "data_iso": "2026-12-07",
           "valor": 50.5,
           "preco": "R$ 50,50/Saca 60 kg"
         }
