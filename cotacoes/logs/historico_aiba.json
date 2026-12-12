@@ -1,14 +1,10 @@
 {
   "ok": true,
   "versao": "1.5.8",
-  "gerado_em": "2026-12-11T19:42:58-03:00",
+  "gerado_em": "2026-12-12T10:08:24-03:00",
   "regra": "Histórico persistente da AIBA/regional. Acumula uma cotação por data real, sem simular valores.",
   "historicos": {
     "Algodão||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 130.0
-      },
       {
         "data": "2026-11-13",
         "valor": 131.67
@@ -96,13 +92,13 @@
       {
         "data": "2026-12-09",
         "valor": 146.0
+      },
+      {
+        "data": "2026-12-12",
+        "valor": 146.0
       }
     ],
     "Arroz||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 108.5
-      },
       {
         "data": "2026-11-13",
         "valor": 108.5
@@ -190,13 +186,13 @@
       {
         "data": "2026-12-09",
         "valor": 105.0
+      },
+      {
+        "data": "2026-12-12",
+        "valor": 105.0
       }
     ],
     "Feijão||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 322.5
-      },
       {
         "data": "2026-11-13",
         "valor": 322.5
@@ -284,13 +280,13 @@
       {
         "data": "2026-12-09",
         "valor": 320.5
+      },
+      {
+        "data": "2026-12-12",
+        "valor": 320.5
       }
     ],
     "Milho||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 59.0
-      },
       {
         "data": "2026-11-13",
         "valor": 59.0
@@ -378,13 +374,13 @@
       {
         "data": "2026-12-09",
         "valor": 59.83
+      },
+      {
+        "data": "2026-12-12",
+        "valor": 59.83
       }
     ],
     "Soja||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 145.25
-      },
       {
         "data": "2026-11-13",
         "valor": 149.25
@@ -472,13 +468,13 @@
       {
         "data": "2026-12-09",
         "valor": 154.33
+      },
+      {
+        "data": "2026-12-12",
+        "valor": 154.0
       }
     ],
     "Sorgo||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-11",
-        "valor": 50.5
-      },
       {
         "data": "2026-11-13",
         "valor": 50.0
@@ -565,6 +561,10 @@
       },
       {
         "data": "2026-12-09",
+        "valor": 51.0
+      },
+      {
+        "data": "2026-12-12",
         "valor": 51.0
       }
     ]
