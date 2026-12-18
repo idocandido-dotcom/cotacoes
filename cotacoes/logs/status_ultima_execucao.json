@@ -3,8 +3,8 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-18T06:01:05-03:00",
-  "ultima_sincronizacao": "2026-12-18 06:01:05",
+  "gerado_em": "2026-12-18T12:41:09-03:00",
+  "ultima_sincronizacao": "2026-12-18 12:41:09",
   "data_limite_cotacoes_ativas": "2026-11-18",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
@@ -21,7 +21,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF / Histórico 360",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 97,
+      "total_registros": 99,
       "produtos_historico": [
         "Soja",
         "Milho",
@@ -48,7 +48,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 1994,
+      "total_registros": 1996,
       "produtos_fallback": [
         "Arroz",
         "Boi Gordo",
@@ -90,7 +90,7 @@
   "resumo": {
     "total_cotacoes_tabela": 41,
     "total_dados_html": 41,
-    "total_cotacoes_brutas": 2440,
+    "total_cotacoes_brutas": 2442,
     "total_cotacoes_descartadas_por_validacao": 1,
     "grupos_descartados_por_data_antiga": 2295,
     "total_sorgo_conab_tabela": 3,
