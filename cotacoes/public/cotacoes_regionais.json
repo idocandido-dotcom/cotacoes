@@ -3,9 +3,9 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-19T23:59:39-03:00",
-  "ultima_sincronizacao": "2026-12-19 23:59:39",
-  "data_limite_cotacoes_ativas": "2026-11-19",
+  "gerado_em": "2026-12-20T06:06:23-03:00",
+  "ultima_sincronizacao": "2026-12-20 06:06:23",
+  "data_limite_cotacoes_ativas": "2026-11-20",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
   "fontes": [
@@ -112,12 +112,6 @@
       "variacao_valor": 9.33,
       "variacao_percentual": 6.8267,
       "historico_30d": [
-        {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 136.67,
-          "preco": "R$ 136,67/Arroba (@)"
-        },
         {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
@@ -252,12 +246,6 @@
       "variacao_percentual": -0.9434,
       "historico_30d": [
         {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 106.0,
-          "preco": "R$ 106,00/Saca 60 kg"
-        },
-        {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
           "valor": 106.0,
@@ -390,12 +378,6 @@
       "variacao_valor": 5.5,
       "variacao_percentual": 1.746,
       "historico_30d": [
-        {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 315.0,
-          "preco": "R$ 315,00/Saca 60 kg"
-        },
         {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
@@ -530,12 +512,6 @@
       "variacao_percentual": -1.918,
       "historico_30d": [
         {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 61.0,
-          "preco": "R$ 61,00/Saca 60 kg"
-        },
-        {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
           "valor": 61.0,
@@ -669,12 +645,6 @@
       "variacao_percentual": 3.01,
       "historico_30d": [
         {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 149.5,
-          "preco": "R$ 149,50/Saca 60 kg"
-        },
-        {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
           "valor": 149.5,
@@ -807,12 +777,6 @@
       "variacao_valor": 1.0,
       "variacao_percentual": 2.0,
       "historico_30d": [
-        {
-          "data": "19/11/2026",
-          "data_iso": "2026-11-19",
-          "valor": 50.0,
-          "preco": "R$ 50,00/Saca 60 kg"
-        },
         {
           "data": "20/11/2026",
           "data_iso": "2026-11-20",
