@@ -3,9 +3,9 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-20T21:08:32-03:00",
-  "ultima_sincronizacao": "2026-12-20 21:08:32",
-  "data_limite_cotacoes_ativas": "2026-11-20",
+  "gerado_em": "2026-12-21T06:56:59-03:00",
+  "ultima_sincronizacao": "2026-12-21 06:56:59",
+  "data_limite_cotacoes_ativas": "2026-11-21",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
   "fontes": [
@@ -21,7 +21,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF / Histórico 360",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 122,
+      "total_registros": 97,
       "produtos_historico": [
         "Soja",
         "Milho",
@@ -88,19 +88,19 @@
     }
   ],
   "resumo": {
-    "total_cotacoes_tabela": 42,
-    "total_dados_html": 42,
+    "total_cotacoes_tabela": 41,
+    "total_dados_html": 41,
     "total_cotacoes_brutas": 2471,
     "total_cotacoes_descartadas_por_validacao": 1,
-    "grupos_descartados_por_data_antiga": 2295,
+    "grupos_descartados_por_data_antiga": 2332,
     "total_sorgo_conab_tabela": 3,
     "total_arroz_extraido": 9,
-    "total_feijao_extraido": 8,
+    "total_feijao_extraido": 7,
     "total_boi_gordo_extraido": 3,
     "total_leite_extraido": 15
   },
-  "total_cotacoes_tabela": 42,
-  "total_dados_html": 42,
+  "total_cotacoes_tabela": 41,
+  "total_dados_html": 41,
   "dados": [
     {
       "estado": "AL",
@@ -131,12 +131,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 90.0,
-          "preco": "R$ 90,00/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -224,12 +218,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 111.0,
-          "preco": "R$ 111,00/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 103.8,
@@ -284,12 +272,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 121.8,
-          "preco": "R$ 121,80/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -346,12 +328,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 109.8,
-          "preco": "R$ 109,80/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 109.8,
@@ -407,12 +383,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 88.8,
-          "preco": "R$ 88,80/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 88.8,
@@ -455,12 +425,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 90.0,
-          "preco": "R$ 90,00/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -517,12 +481,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 109.8,
-          "preco": "R$ 109,80/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 109.8,
@@ -577,12 +535,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 388.8,
-          "preco": "R$ 388,80/Arroba (@)"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -639,12 +591,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 380.85,
-          "preco": "R$ 380,85/Arroba (@)"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 390.75,
@@ -699,12 +645,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 381.6,
-          "preco": "R$ 381,60/Arroba (@)"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -761,12 +701,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 332.4,
-          "preco": "R$ 332,40/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 326.4,
@@ -821,12 +755,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 220.2,
-          "preco": "R$ 220,20/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -883,12 +811,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 307.8,
-          "preco": "R$ 307,80/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 319.8,
@@ -911,43 +833,6 @@
           "data_iso": "2026-12-18",
           "valor": 343.2,
           "preco": "R$ 343,20/Saca 60 kg"
-        }
-      ]
-    },
-    {
-      "estado": "PE",
-      "cidade": "Média UF",
-      "regiao": "Pernambuco",
-      "produto": "Feijão — Produtor",
-      "produto_base": "Feijão",
-      "produto_original": "FEIJAO",
-      "tipo_produto": "principal",
-      "nivel_comercializacao": "Produtor",
-      "nivel_comercializacao_chave": "preco_produtor",
-      "prioridade_nivel_preco": 1,
-      "categoria": "commodity_agricola",
-      "valor": 325.2,
-      "preco": "R$ 325,20/Saca 60 kg",
-      "preco_original": 5.42,
-      "unidade": "Saca 60 kg",
-      "unidade_original": "Kg",
-      "fator_conversao": 60.0,
-      "conversao_aplicada": true,
-      "data": "16/11/2026 a 20/11/2026",
-      "data_iso": "2026-11-20",
-      "data_inicio_iso": "2026-11-16",
-      "data_fim_iso": "2026-11-20",
-      "periodo_referencia": "16/11/2026 a 20/11/2026",
-      "fonte": "CONAB - Preços Agropecuários Semanal UF",
-      "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
-      "variacao_valor": null,
-      "variacao_percentual": null,
-      "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 325.2,
-          "preco": "R$ 325,20/Saca 60 kg"
         }
       ]
     },
@@ -980,12 +865,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 357.0,
-          "preco": "R$ 357,00/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1042,12 +921,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 202.8,
-          "preco": "R$ 202,80/Saca 60 kg"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 207.6,
@@ -1090,12 +963,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 300.0,
-          "preco": "R$ 300,00/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1152,12 +1019,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.43,
-          "preco": "R$ 2,43/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 2.33,
@@ -1206,12 +1067,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 3.93,
-          "preco": "R$ 3,93/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1268,12 +1123,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.45,
-          "preco": "R$ 2,45/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 2.52,
@@ -1328,12 +1177,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.37,
-          "preco": "R$ 2,37/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1390,12 +1233,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.27,
-          "preco": "R$ 2,27/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 2.27,
@@ -1450,12 +1287,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.35,
-          "preco": "R$ 2,35/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1512,12 +1343,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 4.29,
-          "preco": "R$ 4,29/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 4.29,
@@ -1567,12 +1392,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 3.59,
-          "preco": "R$ 3,59/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 3.59,
@@ -1621,12 +1440,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 3.48,
-          "preco": "R$ 3,48/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1683,12 +1496,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.57,
-          "preco": "R$ 2,57/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 5.0,
@@ -1743,12 +1550,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.58,
-          "preco": "R$ 2,58/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -1805,12 +1606,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 3.67,
-          "preco": "R$ 3,67/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 3.67,
@@ -1854,12 +1649,6 @@
       "variacao_percentual": null,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.37,
-          "preco": "R$ 2,37/Litro"
-        },
-        {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
           "valor": 2.44,
@@ -1902,12 +1691,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.52,
-          "preco": "R$ 2,52/Litro"
-        },
         {
           "data": "04/12/2026",
           "data_iso": "2026-12-04",
@@ -1957,12 +1740,6 @@
       "variacao_valor": null,
       "variacao_percentual": null,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 2.33,
-          "preco": "R$ 2,33/Litro"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -2015,15 +1792,9 @@
       "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
-      "variacao_valor": 1.2,
-      "variacao_percentual": 2.4096,
+      "variacao_valor": 1.8,
+      "variacao_percentual": 3.6585,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 49.8,
-          "preco": "R$ 49,80/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -2076,15 +1847,9 @@
       "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
-      "variacao_valor": 0.0,
-      "variacao_percentual": 0.0,
+      "variacao_valor": -2.4,
+      "variacao_percentual": -4.4444,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 51.6,
-          "preco": "R$ 51,60/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -2137,15 +1902,9 @@
       "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
-      "variacao_valor": 0.0,
-      "variacao_percentual": 0.0,
+      "variacao_valor": -15.0,
+      "variacao_percentual": -25.0,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 45.0,
-          "preco": "R$ 45,00/Saca 60 kg"
-        },
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
@@ -2201,12 +1960,6 @@
       "variacao_valor": 9.33,
       "variacao_percentual": 6.8267,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 136.67,
-          "preco": "R$ 136,67/Arroba (@)"
-        },
         {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
@@ -2335,12 +2088,6 @@
       "variacao_percentual": -0.9434,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 106.0,
-          "preco": "R$ 106,00/Saca 60 kg"
-        },
-        {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
           "valor": 106.0,
@@ -2467,12 +2214,6 @@
       "variacao_valor": 5.5,
       "variacao_percentual": 1.746,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 315.0,
-          "preco": "R$ 315,00/Saca 60 kg"
-        },
         {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
@@ -2601,12 +2342,6 @@
       "variacao_percentual": -1.918,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 61.0,
-          "preco": "R$ 61,00/Saca 60 kg"
-        },
-        {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
           "valor": 61.0,
@@ -2734,12 +2469,6 @@
       "variacao_percentual": 3.01,
       "historico_30d": [
         {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 149.5,
-          "preco": "R$ 149,50/Saca 60 kg"
-        },
-        {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
           "valor": 149.5,
@@ -2866,12 +2595,6 @@
       "variacao_valor": 1.0,
       "variacao_percentual": 2.0,
       "historico_30d": [
-        {
-          "data": "20/11/2026",
-          "data_iso": "2026-11-20",
-          "valor": 50.0,
-          "preco": "R$ 50,00/Saca 60 kg"
-        },
         {
           "data": "21/11/2026",
           "data_iso": "2026-11-21",
