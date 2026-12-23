@@ -3,9 +3,9 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-22T21:55:06-03:00",
-  "ultima_sincronizacao": "2026-12-22 21:55:06",
-  "data_limite_cotacoes_ativas": "2026-11-22",
+  "gerado_em": "2026-12-23T06:25:07-03:00",
+  "ultima_sincronizacao": "2026-12-23 06:25:07",
+  "data_limite_cotacoes_ativas": "2026-11-23",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
   "fontes": [
@@ -1957,15 +1957,9 @@
       "periodo_referencia": "12/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
-      "variacao_valor": 9.33,
-      "variacao_percentual": 6.8267,
+      "variacao_valor": 13.67,
+      "variacao_percentual": 10.3302,
       "historico_30d": [
-        {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 136.67,
-          "preco": "R$ 136,67/Arroba (@)"
-        },
         {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
@@ -2082,12 +2076,6 @@
       "variacao_percentual": -0.9434,
       "historico_30d": [
         {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 106.0,
-          "preco": "R$ 106,00/Saca 60 kg"
-        },
-        {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
           "valor": 106.0,
@@ -2203,12 +2191,6 @@
       "variacao_percentual": 1.746,
       "historico_30d": [
         {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 315.0,
-          "preco": "R$ 315,00/Saca 60 kg"
-        },
-        {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
           "valor": 315.0,
@@ -2320,15 +2302,9 @@
       "periodo_referencia": "12/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
-      "variacao_valor": -1.17,
-      "variacao_percentual": -1.918,
+      "variacao_valor": 3.83,
+      "variacao_percentual": 6.8393,
       "historico_30d": [
-        {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 61.0,
-          "preco": "R$ 61,00/Saca 60 kg"
-        },
         {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
@@ -2441,15 +2417,9 @@
       "periodo_referencia": "12/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
-      "variacao_valor": 4.5,
-      "variacao_percentual": 3.01,
+      "variacao_valor": 2.5,
+      "variacao_percentual": 1.6502,
       "historico_30d": [
-        {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 149.5,
-          "preco": "R$ 149,50/Saca 60 kg"
-        },
         {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
@@ -2562,15 +2532,9 @@
       "periodo_referencia": "12/12/2026",
       "fonte": "AIBA",
       "fonte_url": "https://aiba.org.br/cotacoes/",
-      "variacao_valor": 1.0,
-      "variacao_percentual": 2.0,
+      "variacao_valor": 2.0,
+      "variacao_percentual": 4.0816,
       "historico_30d": [
-        {
-          "data": "22/11/2026",
-          "data_iso": "2026-11-22",
-          "valor": 50.0,
-          "preco": "R$ 50,00/Saca 60 kg"
-        },
         {
           "data": "23/11/2026",
           "data_iso": "2026-11-23",
