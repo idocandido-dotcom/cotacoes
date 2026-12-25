@@ -3,8 +3,8 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2026-12-24T06:42:22-03:00",
-  "ultima_sincronizacao": "2026-12-24 06:42:22",
+  "gerado_em": "2026-12-24T21:59:47-03:00",
+  "ultima_sincronizacao": "2026-12-24 21:59:47",
   "data_limite_cotacoes_ativas": "2026-11-24",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
@@ -21,7 +21,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF / Histórico 360",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 97,
+      "total_registros": 98,
       "produtos_historico": [
         "Soja",
         "Milho",
@@ -48,7 +48,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 2025,
+      "total_registros": 2029,
       "produtos_fallback": [
         "Arroz",
         "Boi Gordo",
@@ -90,7 +90,7 @@
   "resumo": {
     "total_cotacoes_tabela": 41,
     "total_dados_html": 41,
-    "total_cotacoes_brutas": 2471,
+    "total_cotacoes_brutas": 2475,
     "total_cotacoes_descartadas_por_validacao": 1,
     "grupos_descartados_por_data_antiga": 2332,
     "total_sorgo_conab_tabela": 3,
@@ -114,18 +114,18 @@
       "nivel_comercializacao_chave": "preco_produtor",
       "prioridade_nivel_preco": 1,
       "categoria": "commodity_agricola",
-      "valor": 90.0,
-      "preco": "R$ 90,00/Saca 60 kg",
-      "preco_original": 1.5,
+      "valor": 88.8,
+      "preco": "R$ 88,80/Saca 60 kg",
+      "preco_original": 1.48,
       "unidade": "Saca 60 kg",
       "unidade_original": "Kg",
       "fator_conversao": 60.0,
       "conversao_aplicada": true,
-      "data": "07/12/2026 a 11/12/2026",
-      "data_iso": "2026-12-11",
-      "data_inicio_iso": "2026-12-07",
-      "data_fim_iso": "2026-12-11",
-      "periodo_referencia": "07/12/2026 a 11/12/2026",
+      "data": "14/12/2026 a 18/12/2026",
+      "data_iso": "2026-12-18",
+      "data_inicio_iso": "2026-12-14",
+      "data_fim_iso": "2026-12-18",
+      "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "variacao_valor": null,
@@ -148,6 +148,12 @@
           "data_iso": "2026-12-11",
           "valor": 90.0,
           "preco": "R$ 90,00/Saca 60 kg"
+        },
+        {
+          "data": "18/12/2026",
+          "data_iso": "2026-12-18",
+          "valor": 88.8,
+          "preco": "R$ 88,80/Saca 60 kg"
         }
       ]
     },
@@ -220,20 +226,20 @@
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
-          "valor": 111.6,
-          "preco": "R$ 111,60/Saca 60 kg"
-        },
-        {
-          "data": "04/12/2026",
-          "data_iso": "2026-12-04",
           "valor": 103.8,
           "preco": "R$ 103,80/Saca 60 kg"
         },
         {
-          "data": "11/12/2026",
-          "data_iso": "2026-12-11",
+          "data": "04/12/2026",
+          "data_iso": "2026-12-04",
           "valor": 102.0,
           "preco": "R$ 102,00/Saca 60 kg"
+        },
+        {
+          "data": "11/12/2026",
+          "data_iso": "2026-12-11",
+          "valor": 102.6,
+          "preco": "R$ 102,60/Saca 60 kg"
         },
         {
           "data": "18/12/2026",
@@ -966,14 +972,14 @@
         {
           "data": "27/11/2026",
           "data_iso": "2026-11-27",
-          "valor": 300.0,
-          "preco": "R$ 300,00/Saca 60 kg"
+          "valor": 150.0,
+          "preco": "R$ 150,00/Saca 60 kg"
         },
         {
           "data": "04/12/2026",
           "data_iso": "2026-12-04",
-          "valor": 300.0,
-          "preco": "R$ 300,00/Saca 60 kg"
+          "valor": 160.2,
+          "preco": "R$ 160,20/Saca 60 kg"
         },
         {
           "data": "11/12/2026",
@@ -1001,18 +1007,18 @@
       "nivel_comercializacao_chave": "preco_produtor",
       "prioridade_nivel_preco": 1,
       "categoria": "pecuaria_leite",
-      "valor": 2.33,
-      "preco": "R$ 2,33/Litro",
-      "preco_original": 2.33,
+      "valor": 2.23,
+      "preco": "R$ 2,23/Litro",
+      "preco_original": 2.23,
       "unidade": "Litro",
       "unidade_original": "Litro",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "07/12/2026 a 11/12/2026",
-      "data_iso": "2026-12-11",
-      "data_inicio_iso": "2026-12-07",
-      "data_fim_iso": "2026-12-11",
-      "periodo_referencia": "07/12/2026 a 11/12/2026",
+      "data": "14/12/2026 a 18/12/2026",
+      "data_iso": "2026-12-18",
+      "data_inicio_iso": "2026-12-14",
+      "data_fim_iso": "2026-12-18",
+      "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "variacao_valor": null,
@@ -1035,6 +1041,12 @@
           "data_iso": "2026-12-11",
           "valor": 2.33,
           "preco": "R$ 2,33/Litro"
+        },
+        {
+          "data": "18/12/2026",
+          "data_iso": "2026-12-18",
+          "valor": 2.23,
+          "preco": "R$ 2,23/Litro"
         }
       ]
     },
@@ -1332,11 +1344,11 @@
       "unidade_original": "Litro",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "07/12/2026 a 11/12/2026",
-      "data_iso": "2026-12-11",
-      "data_inicio_iso": "2026-12-07",
-      "data_fim_iso": "2026-12-11",
-      "periodo_referencia": "07/12/2026 a 11/12/2026",
+      "data": "14/12/2026 a 18/12/2026",
+      "data_iso": "2026-12-18",
+      "data_inicio_iso": "2026-12-14",
+      "data_fim_iso": "2026-12-18",
+      "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "variacao_valor": null,
@@ -1357,6 +1369,12 @@
         {
           "data": "11/12/2026",
           "data_iso": "2026-12-11",
+          "valor": 4.29,
+          "preco": "R$ 4,29/Litro"
+        },
+        {
+          "data": "18/12/2026",
+          "data_iso": "2026-12-18",
           "valor": 4.29,
           "preco": "R$ 4,29/Litro"
         }
@@ -1381,11 +1399,11 @@
       "unidade_original": "Litro",
       "fator_conversao": 1.0,
       "conversao_aplicada": false,
-      "data": "07/12/2026 a 11/12/2026",
-      "data_iso": "2026-12-11",
-      "data_inicio_iso": "2026-12-07",
-      "data_fim_iso": "2026-12-11",
-      "periodo_referencia": "07/12/2026 a 11/12/2026",
+      "data": "14/12/2026 a 18/12/2026",
+      "data_iso": "2026-12-18",
+      "data_inicio_iso": "2026-12-14",
+      "data_fim_iso": "2026-12-18",
+      "periodo_referencia": "14/12/2026 a 18/12/2026",
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "fonte_url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "variacao_valor": null,
@@ -1406,6 +1424,12 @@
         {
           "data": "11/12/2026",
           "data_iso": "2026-12-11",
+          "valor": 3.59,
+          "preco": "R$ 3,59/Litro"
+        },
+        {
+          "data": "18/12/2026",
+          "data_iso": "2026-12-18",
           "valor": 3.59,
           "preco": "R$ 3,59/Litro"
         }
