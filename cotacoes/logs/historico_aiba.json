@@ -1,14 +1,10 @@
 {
   "ok": true,
   "versao": "1.5.8",
-  "gerado_em": "2026-12-27T21:29:21-03:00",
+  "gerado_em": "2026-12-28T07:40:55-03:00",
   "regra": "Histórico persistente da AIBA/regional. Acumula uma cotação por data real, sem simular valores.",
   "historicos": {
     "Algodão||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-27",
-        "valor": 144.33
-      },
       {
         "data": "2026-11-28",
         "valor": 144.33
@@ -48,10 +44,6 @@
     ],
     "Arroz||BA||Oeste da Bahia - AIBA||AIBA": [
       {
-        "data": "2026-11-27",
-        "valor": 111.0
-      },
-      {
         "data": "2026-11-28",
         "valor": 111.0
       },
@@ -89,10 +81,6 @@
       }
     ],
     "Feijão||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-27",
-        "valor": 320.0
-      },
       {
         "data": "2026-11-28",
         "valor": 320.0
@@ -132,10 +120,6 @@
     ],
     "Milho||BA||Oeste da Bahia - AIBA||AIBA": [
       {
-        "data": "2026-11-27",
-        "valor": 59.5
-      },
-      {
         "data": "2026-11-28",
         "valor": 59.5
       },
@@ -174,10 +158,6 @@
     ],
     "Soja||BA||Oeste da Bahia - AIBA||AIBA": [
       {
-        "data": "2026-11-27",
-        "valor": 151.5
-      },
-      {
         "data": "2026-11-28",
         "valor": 151.5
       },
@@ -215,10 +195,6 @@
       }
     ],
     "Sorgo||BA||Oeste da Bahia - AIBA||AIBA": [
-      {
-        "data": "2026-11-27",
-        "valor": 50.5
-      },
       {
         "data": "2026-11-28",
         "valor": 50.5
