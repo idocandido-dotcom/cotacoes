@@ -3,9 +3,9 @@
   "projeto": "Nordeste Agro",
   "modulo": "cotacoes",
   "versao": "1.5.8",
-  "gerado_em": "2027-01-01T07:30:51-03:00",
-  "ultima_sincronizacao": "2027-01-01 07:30:51",
-  "data_limite_cotacoes_ativas": "2026-12-02",
+  "gerado_em": "2027-01-02T06:47:38-03:00",
+  "ultima_sincronizacao": "2027-01-02 06:47:38",
+  "data_limite_cotacoes_ativas": "2026-12-03",
   "dias_maximos_cotacao_ativa": 30,
   "politica": "CONAB é a fonte principal. Produtos 360º para Soja, Milho e Algodão; SIAGRO/Preço Médio UF para Sorgo, Arroz, Feijão, Boi Gordo e Leite; regionais como complemento; CEPEA fora da tabela principal. AIBA acumula histórico próprio persistente em cotacoes/logs/historico_aiba.json e remove duplicidades visuais por produto/praça/data.",
   "fontes": [
@@ -48,7 +48,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal UF",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
       "status": "ok",
-      "total_registros": 2073,
+      "total_registros": 1883,
       "produtos_fallback": [
         "Arroz",
         "Boi Gordo",
@@ -62,7 +62,7 @@
       "fonte": "CONAB - Preços Agropecuários Semanal Município",
       "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalMunicipio.txt",
       "status": "ok",
-      "total_registros": 440,
+      "total_registros": 0,
       "produtos_fallback": [
         "Arroz",
         "Boi Gordo",
@@ -90,9 +90,9 @@
   "resumo": {
     "total_cotacoes_tabela": 41,
     "total_dados_html": 41,
-    "total_cotacoes_brutas": 2519,
+    "total_cotacoes_brutas": 1889,
     "total_cotacoes_descartadas_por_validacao": 1,
-    "grupos_descartados_por_data_antiga": 2367,
+    "grupos_descartados_por_data_antiga": 1737,
     "total_sorgo_conab_tabela": 3,
     "total_arroz_extraido": 9,
     "total_feijao_extraido": 7,
@@ -232,8 +232,8 @@
         {
           "data": "04/12/2026",
           "data_iso": "2026-12-04",
-          "valor": 103.8,
-          "preco": "R$ 103,80/Saca 60 kg"
+          "valor": 102.0,
+          "preco": "R$ 102,00/Saca 60 kg"
         },
         {
           "data": "11/12/2026",
@@ -244,8 +244,8 @@
         {
           "data": "18/12/2026",
           "data_iso": "2026-12-18",
-          "valor": 102.0,
-          "preco": "R$ 102,00/Saca 60 kg"
+          "valor": 102.6,
+          "preco": "R$ 102,60/Saca 60 kg"
         },
         {
           "data": "25/12/2026",
